@@ -1,0 +1,14 @@
+- name: Install fish
+  ansible.builtin.dnf:
+    name: fish
+    state: latest
+
+- name: Change user shell to fish
+  ansible.builtin.command:
+    cmd: chsh -s /usr/bin/fish pierre
+  become: true
+
+- name: Create fish config directory
+  file:
+    path: ~/.config/fish
+    state: directory

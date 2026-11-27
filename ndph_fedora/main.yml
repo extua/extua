@@ -6,6 +6,7 @@
   roles:
     - timeserver
     - oxford_repo_mirror
+    - fish
 
   tasks:
     - name: Copy dotfiles
@@ -25,4 +26,5 @@
           - rust-src
           - helix
           - bat
+          - fastfetch
         state: latest

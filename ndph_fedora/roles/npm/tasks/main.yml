@@ -1,0 +1,18 @@
+- name: Install bash LSP
+  community.general.npm:
+    name: bash-language-server
+    global: true
+    state: latest
+
+- name: Install ansible LSP
+  community.general.npm:
+    name: ansible-language-server
+    global: true
+    state: latest
+
+- name: Install shfmt
+  community.general.golang_package:
+    name: mvdan.cc/sh/v3/cmd/shfmt
+    state: latest
+  environment:
+    GOBIN: /opt

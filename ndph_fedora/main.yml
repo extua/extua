@@ -7,6 +7,7 @@
     - timeserver
     - oxford_repo_mirror
     - fish
+    - npm
 
   tasks:
     - name: Copy dotfiles
@@ -26,5 +27,10 @@
           - rust-src
           - helix
           - bat
+          - eza
           - fastfetch
+          - ShellCheck
+          - golang
+          - nodejs
         state: latest
+

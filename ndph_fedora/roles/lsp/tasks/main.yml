@@ -15,4 +15,4 @@
     name: mvdan.cc/sh/v3/cmd/shfmt
     state: latest
   environment:
-    GOBIN: /opt
+    GOBIN: /opt # This is added to the path in fish config

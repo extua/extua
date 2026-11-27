@@ -7,7 +7,7 @@
     - timeserver
     - oxford_repo_mirror
     - fish
-    - npm
+    - lsp
 
   tasks:
     - name: Copy dotfiles
